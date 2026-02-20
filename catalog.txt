@@ -1,0 +1,4 @@
+Software Construction:Joud Mohammed:9781112223334:5
+Data Structures:Yara Ahmed:9784445556667:3
+Advanced Java:Sara Ali:9787778889990:4
+InvalidData:MissingParts
